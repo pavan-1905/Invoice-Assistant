@@ -1,4 +1,4 @@
-# Invoice Assistant: Pavan Joshi
+# Invoice Assistant: 
 
 A Streamlit-based invoice processing assistant designed to help accounts payable teams extract, review, validate, and track invoice information.
 
@@ -6,7 +6,7 @@ A Streamlit-based invoice processing assistant designed to help accounts payable
 
 **GitHub Repository:** [Invoice-Assistant](https://github.com/pavan-1905/Invoice-Assistant)
 
-## The problem, in my words
+## The problem
 
 Accounts payable teams receive invoices in different formats, including digitally generated PDFs and scanned documents. Manually entering invoice details, checking calculations, and identifying duplicate invoices can be time-consuming and error-prone.
 
