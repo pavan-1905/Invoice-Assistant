@@ -1,4 +1,4 @@
-# Invoice Assistant: 
+# Invoice Assistant: Pavan Joshi
 
 A Streamlit-based invoice processing assistant designed to help accounts payable teams extract, review, validate, and track invoice information.
 
